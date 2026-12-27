@@ -1,0 +1,4 @@
+body{margin:0}
+a{transition:color .2s ease}
+button,input,select,textarea{font-family:inherit}
+::selection{background:#b9f2f0;color:#081020}

@@ -1,0 +1,12 @@
+import React from 'react';
+import { CTA, Eyebrow, FeatureCard, PageHero, SectionTitle } from '../UI';
+
+export default function About() {
+  return <>
+    <PageHero eyebrow="ABOUT ALMOZ" title="Curiosity into" accent="capability." description="Almoz is a technology-led initiative focused on building useful digital solutions and helping people develop skills for a changing world."/>
+    <section className="section-pad"><div className="container story-grid"><div><Eyebrow>OUR STORY</Eyebrow><h2>Technology should make progress <span>possible.</span></h2></div><div className="story-copy"><p>We believe the best technology is not simply advanced; it is understandable, dependable and designed around the people who use it. Almoz brings together software development, AI, cybersecurity and practical technology education under one forward-looking identity.</p><p>Our approach is grounded in learning, experimentation and thoughtful execution. Whether the goal is to launch a digital product, strengthen an application or build technical confidence, we aim to make the next step clearer.</p></div></div></section>
+    <section className="dark-section section-pad"><div className="container"><SectionTitle eyebrow="WHAT GUIDES US" title="Principles behind" accent="every decision."/><div className="feature-grid three"><FeatureCard icon="bi-compass" title="Purpose before tools" description="Understand the challenge first, then choose technology that genuinely fits." number="01"/><FeatureCard icon="bi-shield-check" title="Trust by design" description="Consider privacy, quality, reliability and security throughout the process." number="02"/><FeatureCard icon="bi-infinity" title="Always learning" description="Stay curious, share knowledge and improve with every iteration." number="03"/></div></div></section>
+    <section className="section-pad"><div className="container values-grid"><div><Eyebrow>OUR MISSION</Eyebrow><h2>Make intelligent technology <span>more useful.</span></h2><p>To create accessible, dependable digital solutions and learning experiences that help people and organizations move forward with confidence.</p></div><div className="values-panel"><div><span>01</span><b>Build with intent</b><p>Every solution should solve a clear problem.</p></div><div><span>02</span><b>Share knowledge</b><p>Learning grows stronger when it is practical.</p></div><div><span>03</span><b>Keep improving</b><p>Quality comes from testing, feedback and iteration.</p></div></div></div></section>
+    <CTA title="Let's make your next step count."/>
+  </>;
+}
